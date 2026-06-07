@@ -130,7 +130,7 @@ impl IrTcValue:
         IrTcValue(id: -1, type_: type_, const_value: Some(value))
 
     fn to_text() -> text:
-        if val imm = self.const_value:
+        if val Some(imm) = self.const_value:
             "#{imm}:{self.type_.to_text()}"
         else:
             "%{self.id}:{self.type_.to_text()}"
