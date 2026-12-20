@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/ormastes/simple/release/1.0.0/assets/brand/simple-iceman.svg" width="72" alt="Simple"></p>
+
 # simple-mllvm-qemu-rtl
 
 A unified compiler backend and CPU emulator written in Simple, built around a shared IR (IR_TC), with RTL co-simulation hooks.
